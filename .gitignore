@@ -1,0 +1,22 @@
+# Environment / secrets
+.env
+testers.json
+
+# Output
+*.csv
+jira_sync.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
